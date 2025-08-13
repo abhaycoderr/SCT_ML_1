@@ -1,0 +1,19 @@
+.venv/
+env/
+venv/
+
+# Saved model file
+*.pkl
+*.joblib
+
+# Python cache and temporary files
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook checkpoint files
+.ipynb_checkpoints/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
